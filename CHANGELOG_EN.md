@@ -6,7 +6,7 @@
 
 ### Unreleased
 
-- 📄 **A commit now shows file content**: the Changes pane's Content tab used to answer "nothing to show here" for a commit — a commit target carried no file path at all. Selecting a commit now lists every changed file with its line counts in the Details tab, and clicking a row opens that file's full content at that revision (`git show <hash>:<path>`) in the Content tab; binary files and files deleted by the commit say so instead of rendering blank.
+- 📄 **A commit now shows file content**: the Changes pane's Content tab used to answer "nothing to show here" for a commit — a commit target carried no file path at all. Selecting a commit now lists every changed file with its line counts in the Details tab, and clicking a row opens that file's full content at that revision (`git show <hash>:<path>`) in the Content tab; a file the commit deleted shows its pre-deletion content with that label, binary files say so instead of rendering blank, and commits from a child repository are read in that child (a container workspace no longer reports every file as deleted).
   - 🧪 Tests: `tests/changes-tab.spec.tsx` covers the file list, the default file and row switching; `tests/git-commit-info.spec.ts` covers the metadata parse and a real repository read.
 
 - 🧾 **Commit details are complete for every commit**: the card used to be fed only by the Git Graph, so a commit opened from the history list said "no commit selected", and previewing B while the graph held A could show A's details. The card now resolves the commit actually being previewed (reusing the graph entry when it matches, otherwise fetching `git.commit-info`) and adds the file count and `+n −m` totals.
