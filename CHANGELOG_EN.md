@@ -6,6 +6,9 @@
 
 ### Unreleased
 
+- 🕘 **The commit graph now shows the author and relative time at the end of every row**: rows used to carry the subject alone, so who made the commit and when it landed were visible only on hover or in the details card. A trailing `author · relative time` column (just now / N minutes ago / yesterday / date, the same wording as the hover card) now lets you check history without hovering; the exact timestamp, short hash and full message stay in the hover and details cards, and the row height (28px), subject ellipsis and windowed paging are unchanged.
+  - 🧪 Tests: `tests/git-graph-ui.spec.tsx` pins the single-line four-cell row (rail / ref pills / subject / author·time), the exact trailing text, and that neither the hash nor the exact timestamp rides the row.
+
 - 📄 **A commit now shows file content**: the Changes pane's Content tab used to answer "nothing to show here" for a commit — a commit target carried no file path at all. Selecting a commit now lists every changed file with its line counts in the Details tab, and clicking a row opens that file's full content at that revision (`git show <hash>:<path>`) in the Content tab; a file the commit deleted shows its pre-deletion content with that label, binary files say so instead of rendering blank, and commits from a child repository are read in that child (a container workspace no longer reports every file as deleted).
   - 🧪 Tests: `tests/changes-tab.spec.tsx` covers the file list, the default file and row switching; `tests/git-commit-info.spec.ts` covers the metadata parse and a real repository read.
 
