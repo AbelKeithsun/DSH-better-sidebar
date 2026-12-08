@@ -276,7 +276,7 @@ export const ar: Record<string, string> = {
   changesNoContent: 'لا يوجد شيء لعرضه هنا',
   commitFiles: 'عدد الملفات: {count}',
   commitFilesMore: 'و{count} ملفًا آخر',
-  commitFileDeleted: 'تم حذف هذا الملف في هذا الكوميت — لا يوجد ما يُعرض',
+  commitFileDeleted: 'تم حذف هذا الملف في هذا الكوميت',
   commitFileBinary: 'ملف ثنائي — لا معاينة نصية',
   changesReadNoDiff: 'القراءة بلا فروقات',
   changesClosePreview: 'إغلاق المعاينة',

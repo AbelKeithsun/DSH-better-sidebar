@@ -273,7 +273,7 @@ export const nl: Record<string, string> = {
   changesNoContent: 'Niets om hier te tonen',
   commitFiles: '{count} bestanden',
   commitFilesMore: 'nog {count} bestanden',
-  commitFileDeleted: 'Dit bestand is in deze commit verwijderd — niets om te tonen',
+  commitFileDeleted: 'Dit bestand is in deze commit verwijderd',
   commitFileBinary: 'Binair bestand — geen tekstvoorbeeld',
   changesReadNoDiff: 'Een read heeft geen diff',
   changesClosePreview: 'Voorbeeld sluiten',

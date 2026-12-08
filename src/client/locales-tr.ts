@@ -275,7 +275,7 @@ export const tr: Record<string, string> = {
   changesNoContent: 'Burada gösterilecek bir şey yok',
   commitFiles: '{count} dosya',
   commitFilesMore: '{count} dosya daha',
-  commitFileDeleted: 'Bu dosya bu commit\'te silindi — gösterilecek içerik yok',
+  commitFileDeleted: 'Bu dosya bu commit\'te silindi',
   commitFileBinary: 'İkili dosya — metin önizlemesi yok',
   changesReadNoDiff: 'Okumanın diff’i yok',
   changesClosePreview: 'Önizlemeyi kapat',

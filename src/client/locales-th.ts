@@ -275,7 +275,7 @@ export const th: Record<string, string> = {
   changesNoContent: 'ไม่มีเนื้อหาให้แสดง',
   commitFiles: '{count} ไฟล์',
   commitFilesMore: 'อีก {count} ไฟล์',
-  commitFileDeleted: 'ไฟล์นี้ถูกลบในคอมมิตนี้ — ไม่มีเนื้อหาให้แสดง',
+  commitFileDeleted: 'ไฟล์นี้ถูกลบในคอมมิตนี้',
   commitFileBinary: 'ไฟล์ไบนารี — ไม่สามารถแสดงตัวอย่างข้อความได้',
   changesReadNoDiff: 'การอ่านไม่มีความต่าง',
   changesClosePreview: 'ปิดตัวอย่าง',

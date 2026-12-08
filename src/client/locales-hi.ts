@@ -275,7 +275,7 @@ export const hi: Record<string, string> = {
   changesNoContent: 'यहाँ दिखाने के लिए कुछ नहीं',
   commitFiles: '{count} फ़ाइलें',
   commitFilesMore: 'और {count} फ़ाइलें',
-  commitFileDeleted: 'यह फ़ाइल इस कमिट में हटा दी गई थी — दिखाने के लिए कुछ नहीं',
+  commitFileDeleted: 'यह फ़ाइल इस कमिट में हटा दी गई थी',
   commitFileBinary: 'बाइनरी फ़ाइल — कोई टेक्स्ट पूर्वावलोकन नहीं',
   changesReadNoDiff: 'पढ़ने का कोई डिफ़ नहीं',
   changesClosePreview: 'पूर्वावलोकन बंद करें',

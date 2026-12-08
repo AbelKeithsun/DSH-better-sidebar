@@ -258,7 +258,7 @@ export const pt: Record<string, string> = {
   changesNoContent: 'Nada para mostrar aqui',
   commitFiles: '{count} arquivos',
   commitFilesMore: 'mais {count} arquivos',
-  commitFileDeleted: 'Este arquivo foi excluído neste commit — nada para mostrar',
+  commitFileDeleted: 'Este arquivo foi excluído neste commit',
   commitFileBinary: 'Arquivo binário — sem pré-visualização de texto',
   changesReadNoDiff: 'Uma leitura não tem diff',
   changesClosePreview: 'Fechar prévia',

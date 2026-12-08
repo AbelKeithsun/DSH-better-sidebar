@@ -258,7 +258,7 @@ export const sv: Record<string, string> = {
   changesNoContent: 'Inget att visa här',
   commitFiles: '{count} filer',
   commitFilesMore: '{count} filer till',
-  commitFileDeleted: 'Filen togs bort i den här commiten — inget att visa',
+  commitFileDeleted: 'Filen togs bort i den här commiten',
   commitFileBinary: 'Binärfil — ingen textförhandsvisning',
   changesReadNoDiff: 'En läsning har ingen diff',
   changesClosePreview: 'Stäng förhandsvisning',

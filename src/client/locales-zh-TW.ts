@@ -290,7 +290,7 @@ export const zhTW: Record<string, string> = {
   changesNoContent: '此檢視暫無內容',
   commitFiles: '{count} 個檔案',
   commitFilesMore: '另有 {count} 個檔案',
-  commitFileDeleted: '此檔案已在此提交中刪除，沒有可顯示的內容',
+  commitFileDeleted: '此檔案已在此提交中刪除',
   commitFileBinary: '二進位檔案，無法以文字預覽',
   changesReadNoDiff: '讀取沒有差異',
   changesClosePreview: '關閉預覽',

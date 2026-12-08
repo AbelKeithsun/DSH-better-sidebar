@@ -277,7 +277,7 @@ export const pl: Record<string, string> = {
   changesNoContent: 'Nie ma tu nic do pokazania',
   commitFiles: '{count} plików',
   commitFilesMore: 'jeszcze {count} plików',
-  commitFileDeleted: 'Ten plik został usunięty w tym commicie — brak zawartości do pokazania',
+  commitFileDeleted: 'Ten plik został usunięty w tym commicie',
   commitFileBinary: 'Plik binarny — brak podglądu tekstowego',
   changesReadNoDiff: 'Odczyt nie ma diffa',
   changesClosePreview: 'Zamknij podgląd',

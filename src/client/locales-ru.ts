@@ -271,7 +271,7 @@ export const ru: Record<string, string> = {
   changesNoContent: 'Здесь нечего показать',
   commitFiles: 'Файлов: {count}',
   commitFilesMore: 'ещё {count} файлов',
-  commitFileDeleted: 'Файл удалён в этом коммите — показывать нечего',
+  commitFileDeleted: 'Файл удалён в этом коммите',
   commitFileBinary: 'Двоичный файл — текстовый просмотр недоступен',
   changesReadNoDiff: 'У чтения нет diff',
   changesClosePreview: 'Закрыть просмотр',

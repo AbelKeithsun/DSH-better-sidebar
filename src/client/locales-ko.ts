@@ -267,7 +267,7 @@ export const ko: Record<string, string> = {
   changesNoContent: '표시할 내용이 없습니다',
   commitFiles: '{count}개 파일',
   commitFilesMore: '{count}개 파일 더',
-  commitFileDeleted: '이 파일은 이 커밋에서 삭제되었습니다 — 표시할 내용이 없습니다',
+  commitFileDeleted: '이 파일은 이 커밋에서 삭제되었습니다',
   commitFileBinary: '바이너리 파일 — 텍스트 미리보기를 지원하지 않습니다',
   changesReadNoDiff: '읽기에는 diff가 없습니다',
   changesClosePreview: '미리보기 닫기',

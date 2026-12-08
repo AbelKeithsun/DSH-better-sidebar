@@ -275,7 +275,7 @@ export const ja: Record<string, string> = {
   changesNoContent: '表示できる内容がありません',
   commitFiles: '{count} ファイル',
   commitFilesMore: 'ほか {count} ファイル',
-  commitFileDeleted: 'このファイルはこのコミットで削除されました — 表示できる内容はありません',
+  commitFileDeleted: 'このファイルはこのコミットで削除されました',
   commitFileBinary: 'バイナリファイル — テキスト表示できません',
   changesReadNoDiff: '読み取りに差分はありません',
   changesClosePreview: 'プレビューを閉じる',

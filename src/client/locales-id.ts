@@ -273,7 +273,7 @@ export const id: Record<string, string> = {
   changesNoContent: 'Tidak ada yang ditampilkan',
   commitFiles: '{count} file',
   commitFilesMore: '{count} file lagi',
-  commitFileDeleted: 'File ini dihapus pada commit ini — tidak ada yang ditampilkan',
+  commitFileDeleted: 'File ini dihapus pada commit ini',
   commitFileBinary: 'File biner — tanpa pratinjau teks',
   changesReadNoDiff: 'Pembacaan tidak punya diff',
   changesClosePreview: 'Tutup pratinjau',

@@ -275,7 +275,7 @@ export const vi: Record<string, string> = {
   changesNoContent: 'Không có nội dung để hiển thị',
   commitFiles: '{count} tệp',
   commitFilesMore: '{count} tệp khác',
-  commitFileDeleted: 'Tệp này đã bị xóa trong commit này — không có nội dung để hiển thị',
+  commitFileDeleted: 'Tệp này đã bị xóa trong commit này',
   commitFileBinary: 'Tệp nhị phân — không có bản xem trước văn bản',
   changesReadNoDiff: 'Lần đọc không có diff',
   changesClosePreview: 'Đóng xem trước',
