@@ -250,6 +250,8 @@ export const ko: Record<string, string> = {
   changesGitLens: 'Git',
   graphAllBranches: '모든 브랜치',
   graphBranchFilter: '브랜치 필터',
+  graphAllAuthors: '모든 작성자',
+  graphAuthorFilter: '작성자 필터',
   graphEmpty: '커밋이 없습니다',
   graphLoadError: '커밋 기록을 불러오지 못했습니다',
   graphLinearFallback: '브랜치가 너무 많아 브랜치 그래프 없이 커밋 기록을 목록으로 표시합니다',

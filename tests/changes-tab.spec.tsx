@@ -165,6 +165,7 @@ function mockGraph(): void {
       { ref: 'refs/heads/main', name: 'main', hashFull: GRAPH_HASH },
       { ref: 'refs/remotes/origin/main', name: 'origin/main', hashFull: GRAPH_HASH },
     ],
+    authors: [{ name: 'Author', email: 'author@example.test' }],
     hasMore: false,
     snapshot: 'one',
   })
@@ -175,7 +176,7 @@ function mockGraph(): void {
 /** A repository with history: the Graph section renders its own empty state. */
 function mockGraphEmpty(): void {
   vi.spyOn(api, 'gitGraph').mockResolvedValue({
-    isRepo: true, root: MAIN, entries: [], branches: [], hasMore: false, snapshot: 'one',
+    isRepo: true, root: MAIN, entries: [], branches: [], authors: [], hasMore: false, snapshot: 'one',
   })
 }
 
@@ -902,10 +903,11 @@ describe('ChangesTab', () => {
       const changes = scroller!.querySelector('[data-scm-section="changes"]')
       const graph = scroller!.querySelector('[data-scm-section="graph"]')
       // The repo / worktree pickers moved into More Actions (#944), so the
-      // Graph section's branch filter is the only select left in the lens.
+      // Graph section's two filters — branch and author — are the only selects
+      // left in the lens.
       const selects = [...container.querySelectorAll('select')]
-      expect(selects).toHaveLength(1)
-      expect(graph!.contains(selects[0]!)).toBe(true)
+      expect(selects).toHaveLength(2)
+      for (const select of selects) expect(graph!.contains(select)).toBe(true)
       const message = changes!.querySelector('[data-message-box]')
       const unstaged = changes!.querySelector('[data-group="unstaged"]')
       expect(message!.querySelector('textarea')).not.toBeNull()
@@ -1440,6 +1442,7 @@ describe('commit file content: repository scope and deletions', () => {
       root: CHILD,
       entries: [graphEntry()],
       branches: [{ ref: 'refs/heads/main', name: 'main', hashFull: GRAPH_HASH }],
+      authors: [{ name: 'Author', email: 'author@example.test' }],
       hasMore: false,
       snapshot: 'one',
     })
@@ -1483,6 +1486,7 @@ describe('commit file content: repository scope and deletions', () => {
       root: MAIN,
       entries: [graphEntry()],
       branches: [{ ref: 'refs/heads/main', name: 'main', hashFull: GRAPH_HASH }],
+      authors: [{ name: 'Author', email: 'author@example.test' }],
       hasMore: false,
       snapshot: 'one',
     })

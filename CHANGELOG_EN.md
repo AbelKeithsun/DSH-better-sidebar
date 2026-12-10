@@ -6,6 +6,9 @@
 
 ### Unreleased
 
+- 🧑 **The commit graph can be filtered by author**: an author picker sits beside the branch picker and lists every author of the current scope (`Name <email>`, most commits first); picking one shows only that author's commits. Both filters apply together and each resets paging on its own. The list presents and matches mailmap-resolved identities, so one person's several addresses do not split into several entries and history committed under an old name is still found; an identity is matched as a whole (`Li` does not drag in `Lin`), and regex metacharacters in it are treated literally.
+  - 🧪 Tests: `tests/git-graph.spec.ts` covers inventory generation, branch scoping, mailmap resolution, filtered paging cursors and malformed identities; `tests/git-graph-ui.spec.tsx` covers the two pickers side by side, paging reset on change, the selection surviving a narrowed list, and the toolbar carrying no other interactive control.
+
 - 🕘 **The commit graph now shows the author and relative time at the end of every row**: rows used to carry the subject alone, so who made the commit and when it landed were visible only on hover or in the details card. A trailing `author · relative time` column (just now / N minutes ago / yesterday / date, the same wording as the hover card) now lets you check history without hovering; the exact timestamp, short hash and full message stay in the hover and details cards, and the row height (28px), subject ellipsis and windowed paging are unchanged.
   - 🧪 Tests: `tests/git-graph-ui.spec.tsx` pins the single-line four-cell row (rail / ref pills / subject / author·time), the exact trailing text, and that neither the hash nor the exact timestamp rides the row.
 

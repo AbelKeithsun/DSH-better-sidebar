@@ -260,6 +260,8 @@ export const pl: Record<string, string> = {
   changesGitLens: 'Git',
   graphAllBranches: 'Wszystkie gałęzie',
   graphBranchFilter: 'Filtr gałęzi',
+  graphAllAuthors: 'Wszyscy autorzy',
+  graphAuthorFilter: 'Filtr autora',
   graphEmpty: 'Brak commitów',
   graphLoadError: 'Nie udało się wczytać historii commitów',
   graphLinearFallback: 'Zbyt wiele gałęzi; historia commitów jest wyświetlana jako lista bez grafu gałęzi',

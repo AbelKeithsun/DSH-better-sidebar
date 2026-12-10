@@ -256,6 +256,8 @@ export const nl: Record<string, string> = {
   changesGitLens: 'Git',
   graphAllBranches: 'Alle branches',
   graphBranchFilter: 'Branchfilter',
+  graphAllAuthors: 'Alle auteurs',
+  graphAuthorFilter: 'Auteurfilter',
   graphEmpty: 'Geen commits',
   graphLoadError: 'Commitgeschiedenis laden mislukt',
   graphLinearFallback: 'Te veel branches; de commitgeschiedenis wordt als lijst zonder vertakkingsgrafiek weergegeven',

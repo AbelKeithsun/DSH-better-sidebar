@@ -258,6 +258,8 @@ export const tr: Record<string, string> = {
   changesGitLens: 'Git',
   graphAllBranches: 'Tüm dallar',
   graphBranchFilter: 'Dal filtresi',
+  graphAllAuthors: 'Tüm yazarlar',
+  graphAuthorFilter: 'Yazar filtresi',
   graphEmpty: 'Commit yok',
   graphLoadError: 'Commit geçmişi yüklenemedi',
   graphLinearFallback: 'Çok fazla dal var; commit geçmişi dal grafiği olmadan liste olarak gösteriliyor',

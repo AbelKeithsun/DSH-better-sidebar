@@ -31,7 +31,7 @@ import type {
 import type { WorkflowRunView } from '../workflow-runs.ts'
 import type { GitGraphOptions, GitGraphResult } from '../git-graph.ts'
 import type { GitCommitInfo } from '../git.ts'
-export type { GitGraphOptions, GitGraphResult, GitGraphEntry, GitGraphBranch } from '../git-graph.ts'
+export type { GitGraphOptions, GitGraphResult, GitGraphEntry, GitGraphBranch, GitGraphAuthor } from '../git-graph.ts'
 export type { GitCommitInfo } from '../git.ts'
 
 /** One wire failure. */

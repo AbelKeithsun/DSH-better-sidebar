@@ -259,6 +259,8 @@ export const ar: Record<string, string> = {
   changesGitLens: 'Git',
   graphAllBranches: 'كل الفروع',
   graphBranchFilter: 'تصفية حسب الفرع',
+  graphAllAuthors: 'كل المؤلفين',
+  graphAuthorFilter: 'تصفية حسب المؤلف',
   graphEmpty: 'لا توجد التزامات',
   graphLoadError: 'تعذر تحميل سجل الالتزامات',
   graphLinearFallback: 'عدد الفروع كبير جدًا؛ يُعرض سجل الالتزامات كقائمة دون رسم للفروع',

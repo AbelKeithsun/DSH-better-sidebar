@@ -258,6 +258,8 @@ export const th: Record<string, string> = {
   changesGitLens: 'Git',
   graphAllBranches: 'ทุก branch',
   graphBranchFilter: 'ตัวกรอง branch',
+  graphAllAuthors: 'ผู้เขียนทั้งหมด',
+  graphAuthorFilter: 'ตัวกรองผู้เขียน',
   graphEmpty: 'ไม่มี commit',
   graphLoadError: 'โหลดประวัติ commit ไม่สำเร็จ',
   graphLinearFallback: 'มีบรานช์มากเกินไป จึงแสดงประวัติ commit เป็นรายการโดยไม่มีกราฟบรานช์',

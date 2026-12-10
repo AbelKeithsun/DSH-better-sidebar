@@ -256,6 +256,8 @@ export const id: Record<string, string> = {
   changesGitLens: 'Git',
   graphAllBranches: 'Semua branch',
   graphBranchFilter: 'Filter branch',
+  graphAllAuthors: 'Semua penulis',
+  graphAuthorFilter: 'Filter penulis',
   graphEmpty: 'Tidak ada commit',
   graphLoadError: 'Gagal memuat riwayat commit',
   graphLinearFallback: 'Terlalu banyak branch; riwayat commit ditampilkan sebagai daftar tanpa grafik branch',

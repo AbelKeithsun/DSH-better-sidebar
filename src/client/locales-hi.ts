@@ -258,6 +258,8 @@ export const hi: Record<string, string> = {
   changesGitLens: 'Git',
   graphAllBranches: 'सभी ब्रांच',
   graphBranchFilter: 'ब्रांच फ़िल्टर',
+  graphAllAuthors: 'सभी लेखक',
+  graphAuthorFilter: 'लेखक फ़िल्टर',
   graphEmpty: 'कोई कमिट नहीं',
   graphLoadError: 'कमिट इतिहास लोड नहीं हो सका',
   graphLinearFallback: 'बहुत अधिक ब्रांच हैं; कमिट इतिहास ब्रांच ग्राफ़ के बिना सूची में दिखाया जा रहा है',

@@ -273,6 +273,8 @@ export const zhHK: Record<string, string> = {
   changesGitLens: 'Git',
   graphAllBranches: '所有分支',
   graphBranchFilter: '分支篩選',
+  graphAllAuthors: '所有提交人',
+  graphAuthorFilter: '提交人篩選',
   graphEmpty: '尚無提交',
   graphLoadError: '載入提交歷史失敗',
   graphLinearFallback: '分支過多，目前顯示不含分支圖的提交列表',
