@@ -261,6 +261,7 @@ export const ar: Record<string, string> = {
   graphBranchFilter: 'تصفية حسب الفرع',
   graphAllAuthors: 'كل المؤلفين',
   graphAuthorFilter: 'تصفية حسب المؤلف',
+  filterNoMatch: 'لا توجد نتائج',
   graphEmpty: 'لا توجد التزامات',
   graphLoadError: 'تعذر تحميل سجل الالتزامات',
   graphLinearFallback: 'عدد الفروع كبير جدًا؛ يُعرض سجل الالتزامات كقائمة دون رسم للفروع',

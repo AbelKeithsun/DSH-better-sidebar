@@ -260,6 +260,7 @@ export const hi: Record<string, string> = {
   graphBranchFilter: 'ब्रांच फ़िल्टर',
   graphAllAuthors: 'सभी लेखक',
   graphAuthorFilter: 'लेखक फ़िल्टर',
+  filterNoMatch: 'कोई मेल नहीं',
   graphEmpty: 'कोई कमिट नहीं',
   graphLoadError: 'कमिट इतिहास लोड नहीं हो सका',
   graphLinearFallback: 'बहुत अधिक ब्रांच हैं; कमिट इतिहास ब्रांच ग्राफ़ के बिना सूची में दिखाया जा रहा है',

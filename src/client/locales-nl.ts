@@ -258,6 +258,7 @@ export const nl: Record<string, string> = {
   graphBranchFilter: 'Branchfilter',
   graphAllAuthors: 'Alle auteurs',
   graphAuthorFilter: 'Auteurfilter',
+  filterNoMatch: 'Geen resultaten',
   graphEmpty: 'Geen commits',
   graphLoadError: 'Commitgeschiedenis laden mislukt',
   graphLinearFallback: 'Te veel branches; de commitgeschiedenis wordt als lijst zonder vertakkingsgrafiek weergegeven',

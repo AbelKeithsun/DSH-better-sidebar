@@ -260,6 +260,7 @@ export const vi: Record<string, string> = {
   graphBranchFilter: 'Bộ lọc nhánh',
   graphAllAuthors: 'Tất cả tác giả',
   graphAuthorFilter: 'Bộ lọc tác giả',
+  filterNoMatch: 'Không có kết quả phù hợp',
   graphEmpty: 'Không có commit',
   graphLoadError: 'Không thể tải lịch sử commit',
   graphLinearFallback: 'Quá nhiều nhánh; lịch sử commit được hiển thị thành danh sách không có đồ thị nhánh',

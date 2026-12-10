@@ -260,6 +260,7 @@ export const tr: Record<string, string> = {
   graphBranchFilter: 'Dal filtresi',
   graphAllAuthors: 'Tüm yazarlar',
   graphAuthorFilter: 'Yazar filtresi',
+  filterNoMatch: 'Eşleşme yok',
   graphEmpty: 'Commit yok',
   graphLoadError: 'Commit geçmişi yüklenemedi',
   graphLinearFallback: 'Çok fazla dal var; commit geçmişi dal grafiği olmadan liste olarak gösteriliyor',

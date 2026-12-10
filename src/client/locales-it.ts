@@ -251,6 +251,7 @@ export const it: Record<string, string> = {
   graphBranchFilter: 'Filtro per ramo',
   graphAllAuthors: 'Tutti gli autori',
   graphAuthorFilter: 'Filtro per autore',
+  filterNoMatch: 'Nessuna corrispondenza',
   graphEmpty: 'Nessun commit',
   graphLoadError: 'Impossibile caricare la cronologia dei commit',
   graphLinearFallback: 'Troppi branch; la cronologia dei commit è mostrata come elenco senza grafico dei rami',

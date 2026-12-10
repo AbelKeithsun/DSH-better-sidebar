@@ -262,6 +262,7 @@ export const pl: Record<string, string> = {
   graphBranchFilter: 'Filtr gałęzi',
   graphAllAuthors: 'Wszyscy autorzy',
   graphAuthorFilter: 'Filtr autora',
+  filterNoMatch: 'Brak dopasowań',
   graphEmpty: 'Brak commitów',
   graphLoadError: 'Nie udało się wczytać historii commitów',
   graphLinearFallback: 'Zbyt wiele gałęzi; historia commitów jest wyświetlana jako lista bez grafu gałęzi',

@@ -258,6 +258,7 @@ export const id: Record<string, string> = {
   graphBranchFilter: 'Filter branch',
   graphAllAuthors: 'Semua penulis',
   graphAuthorFilter: 'Filter penulis',
+  filterNoMatch: 'Tidak ada yang cocok',
   graphEmpty: 'Tidak ada commit',
   graphLoadError: 'Gagal memuat riwayat commit',
   graphLinearFallback: 'Terlalu banyak branch; riwayat commit ditampilkan sebagai daftar tanpa grafik branch',

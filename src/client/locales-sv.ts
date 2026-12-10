@@ -243,6 +243,7 @@ export const sv: Record<string, string> = {
   graphBranchFilter: 'Grenfilter',
   graphAllAuthors: 'Alla författare',
   graphAuthorFilter: 'Författarfilter',
+  filterNoMatch: 'Inga träffar',
   graphEmpty: 'Inga commits',
   graphLoadError: 'Kunde inte läsa in commit-historiken',
   graphLinearFallback: 'För många grenar; commit-historiken visas som en lista utan grengraf',
